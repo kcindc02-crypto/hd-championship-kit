@@ -1,0 +1,7 @@
+# local team data - NEVER commit to GitHub
+# This folder holds your separate Firefox-login team(s).
+# Generic tools live in the public repo. Private team JSON stays here only.
+
+teams/
+*.private.json
+ranked.json
